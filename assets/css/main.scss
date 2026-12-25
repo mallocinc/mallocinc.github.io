@@ -111,6 +111,7 @@ pre, code {
 .home-profile {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 1rem;
   margin-bottom: 1.5rem;
 }
@@ -120,8 +121,8 @@ pre, code {
 }
 
 .avatar {
-  width: 72px;
-  height: 72px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
   object-fit: cover;
   border: 2px solid $green;
