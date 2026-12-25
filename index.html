@@ -3,7 +3,11 @@ layout: default
 title: Home
 ---
 
-<h1>mallocinc</h1>
+<div class="home-profile">
+  <img src="{{ '/assets/img/avatar.jpg' | relative_url }}" alt="avatar" class="avatar">
+  <h1>mallocinc</h1>
+</div>
+
 <ul>
   {% for post in site.posts %}
       <li>

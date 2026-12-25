@@ -107,3 +107,22 @@ pre, code {
   border-color: $green;
   text-decoration: none;
 }
+
+.home-profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.home-profile h1 {
+  margin: 0;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid $green;
+}
