@@ -123,9 +123,10 @@ pre, code {
 .avatar {
   width: 48px;
   height: 48px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid $green;
+  border-radius: 0;
+  padding: 1rem 1.2rem;
+  box-shadow: none;
+  transition: background-color 0.15s ease;
 }
 
 mjx-container:not([display="true"]) {
@@ -150,14 +151,17 @@ mjx-container[display="true"] {
 .post-card {
   background-color: $bg1;
   border: 1px solid $bg3;
-  border-radius: 8px;
+  border-radius: 0px;
   padding: 1rem 1.2rem;
+  box-shadow: none;
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .post-card:hover {
   background-color: $bg2;
-  border-color: $green;
+  border-color: $bg3;
+  box-shadow: none;
+  filter: none;
 }
 
 .post-card-header {
